@@ -1,0 +1,420 @@
+{
+  "resolution_hd": [
+    540,
+    960
+  ],
+  "resolution_pixel": [
+    180,
+    320
+  ],
+  "scenes": {
+    "hospital_birth": {
+      "name": "产房",
+      "hd": "scenes_hd/hospital_birth.png",
+      "pixel": "scenes_pixel/hospital_birth.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    },
+    "home_old_apt": {
+      "name": "90年代老房子客厅",
+      "hd": "scenes_hd/home_old_apt.png",
+      "pixel": "scenes_pixel/home_old_apt.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    },
+    "home_modern": {
+      "name": "现代单元客厅",
+      "hd": "scenes_hd/home_modern.png",
+      "pixel": "scenes_pixel/home_modern.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    },
+    "home_villa": {
+      "name": "独栋别墅大厅",
+      "hd": "scenes_hd/home_villa.png",
+      "pixel": "scenes_pixel/home_villa.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    },
+    "rent_room": {
+      "name": "出租屋单间",
+      "hd": "scenes_hd/rent_room.png",
+      "pixel": "scenes_pixel/rent_room.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    },
+    "primary_playground": {
+      "name": "小学操场",
+      "hd": "scenes_hd/primary_playground.png",
+      "pixel": "scenes_pixel/primary_playground.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    },
+    "middle_classroom": {
+      "name": "中学教室",
+      "hd": "scenes_hd/middle_classroom.png",
+      "pixel": "scenes_pixel/middle_classroom.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    },
+    "univ_dorm": {
+      "name": "大学宿舍",
+      "hd": "scenes_hd/univ_dorm.png",
+      "pixel": "scenes_pixel/univ_dorm.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    },
+    "office_cubicle": {
+      "name": "写字楼格子间",
+      "hd": "scenes_hd/office_cubicle.png",
+      "pixel": "scenes_pixel/office_cubicle.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    },
+    "old_street": {
+      "name": "老街夜市",
+      "hd": "scenes_hd/old_street.png",
+      "pixel": "scenes_pixel/old_street.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    },
+    "livehouse": {
+      "name": "地下乐队现场",
+      "hd": "scenes_hd/livehouse.png",
+      "pixel": "scenes_pixel/livehouse.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    },
+    "park_chess": {
+      "name": "公园象棋摊",
+      "hd": "scenes_hd/park_chess.png",
+      "pixel": "scenes_pixel/park_chess.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    },
+    "seaside": {
+      "name": "海边栈道",
+      "hd": "scenes_hd/seaside.png",
+      "pixel": "scenes_pixel/seaside.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    },
+    "cemetery_hill": {
+      "name": "山坡墓园",
+      "hd": "scenes_hd/cemetery_hill.png",
+      "pixel": "scenes_pixel/cemetery_hill.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    },
+    "xiuxian_mountain": {
+      "name": "云雾仙山",
+      "hd": "scenes_hd/xiuxian_mountain.png",
+      "pixel": "scenes_pixel/xiuxian_mountain.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    },
+    "star_bridge": {
+      "name": "星舰舰桥",
+      "hd": "scenes_hd/star_bridge.png",
+      "pixel": "scenes_pixel/star_bridge.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    },
+    "isekai_town": {
+      "name": "异世界草原城堡",
+      "hd": "scenes_hd/isekai_town.png",
+      "pixel": "scenes_pixel/isekai_town.png",
+      "ground_y_ratio": 0.8,
+      "slots": {
+        "slot_left": {
+          "x": 0.22,
+          "y": 0.8
+        },
+        "slot_center_back": {
+          "x": 0.5,
+          "y": 0.78
+        },
+        "slot_right": {
+          "x": 0.78,
+          "y": 0.8
+        },
+        "slot_ceiling": {
+          "x": 0.5,
+          "y": 0.16
+        }
+      }
+    }
+  }
+}
